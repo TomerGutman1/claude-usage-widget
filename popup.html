@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Claude Usage</h1>
+      <div class="header-actions">
+        <button id="settings-btn" title="Settings">⚙</button>
+        <button id="refresh" title="Refresh now">↻</button>
+      </div>
+    </header>
+
+    <div id="settings-panel" class="settings-panel hidden">
+      <label for="api-key-input">Anthropic Admin API Key</label>
+      <div class="settings-row">
+        <input type="password" id="api-key-input" placeholder="sk-ant-admin-..." spellcheck="false">
+        <button id="save-key" title="Save">Save</button>
+        <button id="clear-key" class="hidden" title="Clear key">✕</button>
+      </div>
+      <div id="key-status" class="key-status hidden"></div>
+    </div>
+
+    <div id="error" class="error hidden"></div>
+    <div id="limits"></div>
+
+    <div id="api-section">
+      <div class="section-divider"></div>
+      <h2 class="section-title">API Usage</h2>
+      <div id="api-usage"></div>
+    </div>
+
+    <footer>
+      <span id="updated"></span>
+      <div class="footer-links">
+        <a href="https://claude.ai/settings/usage" target="_blank">claude.ai →</a>
+        <a href="https://console.anthropic.com/settings/usage" target="_blank">console →</a>
+      </div>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
